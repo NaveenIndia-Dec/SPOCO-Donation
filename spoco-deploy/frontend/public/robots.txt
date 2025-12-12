@@ -1,0 +1,33 @@
+# robots.txt for SPOCO Sports School Chandargi
+# https://donate.spoco.org
+
+User-agent: *
+Allow: /
+
+# Disallow admin/CRM pages
+Disallow: /crm/
+Disallow: /donor/dashboard/
+Disallow: /donor/login/
+Disallow: /donor/register/
+Disallow: /donor/forgot-password/
+Disallow: /donor/reset-password/
+Disallow: /test-api/
+
+# Allow important pages
+Allow: /
+Allow: /about
+Allow: /csr
+Allow: /events
+Allow: /gallery
+Allow: /donate
+Allow: /be-a-volunteer
+Allow: /engage-with-spoco
+Allow: /join-the-cause/
+Allow: /contact-us
+
+# Sitemap location
+Sitemap: https://donate.spoco.org/sitemap.xml
+
+# Crawl-delay (optional, adjust as needed)
+Crawl-delay: 1
+

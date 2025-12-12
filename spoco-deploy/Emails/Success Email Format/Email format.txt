@@ -1,0 +1,25 @@
+Dear {name},
+
+We sincerely thank you for your generous contribution to SPOCO.
+Your support helps us continue our mission of empowering young athletes and nurturing sporting talent across communities.
+
+Here are the details of your donation:
+
+Donor: {fullname}
+Donation: {donation}
+Donation Date: {date}
+Amount: {amount}
+Payment Method: {payment_method}
+Payment ID: {payment_id}
+
+{receipt_link}
+
+Every contribution no matter the amount or purpose plays an important role in helping us promote sports, education, and opportunity for all.
+Your belief in our vision truly makes a difference.
+
+With heartfelt gratitude,
+Team SPOCO
+Sports Promotion and Development Co-operative Ltd
+
+Registered Details:
+CSR1 | 12A | 80G | Registration No: DRL:7171:OF1983
